@@ -1,0 +1,14 @@
+{
+  "name": "@lolka-streamdeck/integration-tests",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@lolka-streamdeck/core": "workspace:*",
+    "@lolka-streamdeck/mock-rpc": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/ws": "8.18.2",
+    "ws": "8.23.2"
+  }
+}

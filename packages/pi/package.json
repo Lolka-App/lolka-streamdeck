@@ -1,0 +1,13 @@
+{
+  "name": "@lolka-streamdeck/pi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@lolka-streamdeck/core": "workspace:*"
+  },
+  "exports": {
+    "./pages": "./src/pages.ts",
+    "./pi-client": "./src/pi-client.ts"
+  }
+}

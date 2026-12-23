@@ -1,0 +1,18 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 8px 12px; background: #2d2d2d; color: #d8d8d8; font: 9pt "Segoe UI", system-ui, sans-serif; }
+.status { display: flex; align-items: center; gap: 8px; padding: 6px 8px; margin-bottom: 10px; border-radius: 4px; background: #3a3a3a; }
+.status[data-state="connected"] { background: #2f4a37; }
+.status[data-state="denied"], .status[data-state="outdated"], .status[data-state="plugin-outdated"] { background: #5a3434; }
+.statusText { flex: 1; line-height: 1.3; }
+button { background: #555; color: #eee; border: 0; border-radius: 3px; padding: 4px 10px; font: inherit; cursor: pointer; }
+button:hover { background: #666; }
+.row { display: flex; align-items: flex-start; margin: 6px 0; }
+.label { width: 30%; min-width: 80px; padding: 4px 8px 0 0; color: #a0a0a0; }
+.control { flex: 1; display: flex; flex-direction: column; gap: 4px; align-items: stretch; min-width: 0; }
+select, input[type="number"] { width: 100%; background: #1e1e1e; color: #eee; border: 1px solid #555; border-radius: 3px; padding: 4px 6px; font: inherit; }
+.check { display: flex; gap: 6px; align-items: center; }
+.hint { color: #a0a0a0; margin: 8px 0; line-height: 1.35; }
+.note { color: #a0a0a0; font-size: 8.5pt; }
+.refresh { align-self: flex-start; }
+.devValue { padding-top: 4px; }

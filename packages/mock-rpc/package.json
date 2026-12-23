@@ -1,0 +1,19 @@
+{
+  "name": "@lolka-streamdeck/mock-rpc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "lolka-mock-rpc": "./src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@lolka-streamdeck/core": "workspace:*",
+    "ws": "8.23.2"
+  },
+  "devDependencies": {
+    "@types/ws": "8.18.2"
+  }
+}

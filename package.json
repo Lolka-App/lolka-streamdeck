@@ -1,0 +1,46 @@
+{
+  "name": "lolka-streamdeck",
+  "version": "0.1.1",
+  "private": true,
+  "license": "MIT",
+  "description": "Плагины Lolka X для Stream Deck (Elgato) и Stream Dock (Ajazz, Mirabox)",
+  "type": "module",
+  "packageManager": "pnpm@12.8.1",
+  "engines": {
+    "node": ">=20.8.1"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:node20": "vitest run packages/core packages/mock-rpc packages/contract-tests packages/integration-tests",
+    "mock": "tsx packages/mock-rpc/src/cli.ts",
+    "contract-test": "vitest run packages/contract-tests",
+    "gen:icons": "tsx tools/gen-icons.ts",
+    "build:images": "tsx tools/build-images.ts",
+    "build": "tsx tools/build.ts",
+    "validate:elgato": "streamdeck validate dist/elgato/app.lolka.streamdeck.sdPlugin --no-update-check",
+    "build:e2e": "tsx tools/build-e2e.ts",
+    "e2e": "vitest run --config vitest.e2e.config.ts",
+    "pack:mirabox": "tsx tools/pack-mirabox.ts",
+    "version:check": "tsx tools/version.ts check",
+    "version:bump": "tsx tools/version.ts bump",
+    "pack:elgato": "streamdeck pack dist/elgato/app.lolka.streamdeck.sdPlugin --output dist/release --no-update-check"
+  },
+  "devDependencies": {
+    "@elgato/cli": "1.10.7",
+    "@eslint/js": "9.39.5",
+    "@resvg/resvg-js": "2.6.2",
+    "@types/node": "20.19.43",
+    "esbuild": "0.28.2",
+    "eslint": "9.39.5",
+    "fflate": "0.8.4",
+    "lucide-static": "0.525.0",
+    "tslib": "2.9.1",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.76.0",
+    "vite": "6.4.6",
+    "vitest": "3.2.7"
+  }
+}
